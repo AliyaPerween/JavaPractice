@@ -9,8 +9,8 @@ public class BinarySearch {
         int n = sc.nextInt();
         int st = 0;
         int end = arr.length-1;
+        int mid = st + end /2 ;
         while(st <= end){
-            int mid = st + (end -st)/2 ;
             if(arr[mid] == n){
                 System.out.println("Found");
                 return;
@@ -21,6 +21,7 @@ public class BinarySearch {
             else {
                 end = mid - 1;
             }
+            mid = st + (end -st)/2 ;
         }
         System.out.println("NOT Found");
     }
