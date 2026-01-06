@@ -1,7 +1,7 @@
-package Arrays;
+package LinearSearch;
 //user input an array and searching number then Print searching number Found or NOT Found in that array.
 import java.util.Scanner;
-public class LinearSearch9 {
+public class LinearSrch {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter length of array: ");

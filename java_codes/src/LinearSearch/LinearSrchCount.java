@@ -1,4 +1,4 @@
-package Arrays;
+package LinearSearch;
 //user input an array and searching number.Find occurrences of searching number in array.
 import java.util.Scanner;
 public class LinearSrchCount {
