@@ -1,4 +1,4 @@
-package Arrays;
+package Sorting;
 //user input an array, Sort that array using Bubble sort.
 import java.util.Scanner;
 public class BubbleSort {

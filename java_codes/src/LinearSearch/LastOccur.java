@@ -13,5 +13,6 @@ public class LastOccur {
                 break;
             }
         }
+        System.out.println("Element NOT found (Invalid Input).");
     }
 }
